@@ -52,10 +52,5 @@ If these tools are useful to you, you can back the work here:
 | ![USDT TRC-20](https://img.shields.io/badge/USDT-Tron%20(TRC--20)-26A17B?style=for-the-badge&logo=tether&logoColor=white) | `TJDjMwMnFLkvaqhRyFwjXoyZvPHjm8qmMK` |
 
 > ⚠️ **Please check the network before sending.**
-> ETH and USDT BEP-20 share the same `0x` address — this is normal, but you must choose the correct network:
-> - **ETH** → Ethereum Mainnet
-> - **USDT BEP-20** → BNB Smart Chain (BEP-20)
-> - **USDT TRC-20** → Tron (TRC-20)
-> - **BTC** → Bitcoin Mainnet
->
+> ETH and USDT BEP-20 share the same `0x` address — this is normal, but you must choose the correct network.
 > Sending funds on the wrong network may result in lost or unrecoverable assets.
