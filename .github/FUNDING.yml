@@ -1,3 +1,3 @@
 # Backs the Sponsor button on repositories in this account.
 # None of these platforms is built into GitHub, so all go under `custom` (max 4 URLs).
-custom: ["https://boosty.to/ferrismind", "https://yoomoney.ru/to/4100118833895985?lang=en", "https://www.donationalerts.com/r/ferrismind"]
+custom: ["BTC: bc1qkcutq20pvty4va66pjap6v9tghcxw8ka0rerz7", "ETH (Ethereum): 0x7Eb4C6ac424471C29874d25e9946Ee93f2ecB8ad", "USDT (BEP-20): 0x7Eb4C6ac424471C29874d25e9946Ee93f2ecB8ad", "USDT (TRC-20): TJDjMwMnFLkvaqhRyFwjXoyZvPHjm8qmMK", "https://boosty.to/ferrismind", "https://yoomoney.ru/to/4100118833895985?lang=en", "https://www.donationalerts.com/r/ferrismind"]
