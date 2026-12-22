@@ -36,8 +36,26 @@ Rust &nbsp;·&nbsp; Tauri &nbsp;·&nbsp; Svelte &nbsp;·&nbsp; TypeScript &nbsp;
 
 Currently building more Rust GUI and local-AI tooling.
 
-## Support
+## ☕ Support the projects
 
 If these tools are useful to you, you can back the work here:
 
 [![Boosty](https://img.shields.io/badge/Boosty-support-F15F5A?style=flat&logo=boosty&logoColor=white)](https://boosty.to/ferrismind) [![YooMoney](https://img.shields.io/badge/YooMoney-donate-8B3FFD?style=flat)](https://yoomoney.ru/to/4100118833895985?lang=en) [![DonationAlerts](https://img.shields.io/badge/DonationAlerts-donate-F57D00?style=flat)](https://www.donationalerts.com/r/ferrismind)
+
+###  with crypto
+
+| Currency/Network | Address | 
+| :--- | :--- |
+| ![BTC](https://img.shields.io/badge/BTC-Bitcoin%20Mainnet-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white) | `bc1qkcutq20pvty4va66pjap6v9tghcxw8ka0rerz7` |
+| ![ETH](https://img.shields.io/badge/ETH-Ethereum%20Mainnet-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white) | `0x7Eb4C6ac424471C29874d25e9946Ee93f2ecB8ad` |
+| ![USDT BEP-20](https://img.shields.io/badge/USDT-BNB%20Smart%20Chain%20(BEP--20)-26A17B?style=for-the-badge&logo=tether&logoColor=white) | `0x7Eb4C6ac424471C29874d25e9946Ee93f2ecB8ad` |
+| ![USDT TRC-20](https://img.shields.io/badge/USDT-Tron%20(TRC--20)-26A17B?style=for-the-badge&logo=tether&logoColor=white) | `TJDjMwMnFLkvaqhRyFwjXoyZvPHjm8qmMK` |
+
+> ⚠️ **Please check the network before sending.**
+> ETH and USDT BEP-20 share the same `0x` address — this is normal, but you must choose the correct network:
+> - **ETH** → Ethereum Mainnet
+> - **USDT BEP-20** → BNB Smart Chain (BEP-20)
+> - **USDT TRC-20** → Tron (TRC-20)
+> - **BTC** → Bitcoin Mainnet
+>
+> Sending funds on the wrong network may result in lost or unrecoverable assets.
